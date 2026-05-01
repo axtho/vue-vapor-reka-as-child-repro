@@ -1,0 +1,21 @@
+{
+  "name": "vue-vapor-reka-as-child-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:browser": "vitest run --browser.headless"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "6.0.6",
+    "vite": "8.0.10",
+    "vitest": "4.1.5",
+    "@vitest/browser-playwright": "4.1.5",
+    "playwright": "1.57.0",
+    "vue": "3.6.0-beta.10",
+    "reka-ui": "2.9.6"
+  },
+  "devDependencies": {}
+}
